@@ -1,0 +1,1 @@
+INSERT INTO batch_params (id, name, valueparam) VALUES (1,'taxes_percentage', 21.0);
